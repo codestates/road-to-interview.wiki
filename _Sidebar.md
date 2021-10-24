@@ -1,4 +1,4 @@
-- [홈](https://github.com/codestates/road-to-interview/wiki)
+- [Home](https://github.com/codestates/road-to-interview/wiki)
 
 - Team
   - [Team Introduction](https://github.com/codestates/road-to-interview/wiki/Team-Introduction)
@@ -12,5 +12,5 @@
   - [API Documents](https://github.com/codestates/road-to-interview/wiki/API-Documents)
   - [Flow Chart](https://github.com/codestates/road-to-interview/wiki/Flow-Chart)
 
-- [레퍼런스](https://github.com/codestates/road-to-interview/wiki/References)
+- [Reference](https://github.com/codestates/road-to-interview/wiki/References)
 
