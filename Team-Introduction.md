@@ -3,7 +3,7 @@
  
 |<img src="" width="150px" height="150px">|<img src="https://avatars.githubusercontent.com/u/73890790?v=4" width="150px" height="150px">|<img src="" width="150px" height="150px">| <img src="" width="150px" height="150px"> |
 | ----| ---- | ---- | ---- |
-|[INTAE KIM](https://github.com/scvd03)|[HUN IM](https://github.com/findmytrueself)| [YONGGUN KIM](https://github.com/yg-kim-korean)|[Han SeongMin](https://github.com/ElleryVernon) |
+|[INTAE KIM](https://github.com/scvd03)|[HUN IM](https://github.com/findmytrueself)| [YONGGUN KIM](https://github.com/yg-kim-korean)|[SUNGJUN JUNG](https://github.com/) |
 
 ### 김인태(Team Leader)
 - Position : Front-end
