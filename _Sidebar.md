@@ -5,12 +5,12 @@
   - [Team Rule](https://github.com/codestates/road-to-interview/wiki/Team-Rule)
 
 - Plan
-  * [Requirement](https://github.com/codestates/road-to-interview/wiki/Requirement)
-  * [Wireframe](https://github.com/codestates/road-to-interview/wiki/Wireframe)
-  * [DB Schema](https://github.com/codestates/road-to-interview/wiki/DB-Schema)
-  * [System Architecture](https://github.com/codestates/road-to-interview/wiki/System-Architecture)
-  * [API Documents](https://github.com/codestates/road-to-interview/wiki/API-Documents)
-  * [Flow Chart](https://github.com/codestates/road-to-interview/wiki/Flow-Chart)
+  - [Requirement](https://github.com/codestates/road-to-interview/wiki/Requirement)
+  - [Wireframe](https://github.com/codestates/road-to-interview/wiki/Wireframe)
+  - [DB Schema](https://github.com/codestates/road-to-interview/wiki/DB-Schema)
+  - [System Architecture](https://github.com/codestates/road-to-interview/wiki/System-Architecture)
+  - [API Documents](https://github.com/codestates/road-to-interview/wiki/API-Documents)
+  - [Flow Chart](https://github.com/codestates/road-to-interview/wiki/Flow-Chart)
 
 - Tech
   - [Tech Reference](https://github.com/codestates/road-to-interview/wiki/References)
