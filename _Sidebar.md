@@ -4,7 +4,7 @@
   - [Team Introduction](https://github.com/codestates/road-to-interview/wiki/Team-Introduction)
   - [Team Rule](https://github.com/codestates/road-to-interview/wiki/Team-Rule)
 
-- Service Requirements
+- Plan
   - [Requirement](https://github.com/codestates/road-to-interview/wiki/Requirement)
   - [Wireframe](https://github.com/codestates/road-to-interview/wiki/Wireframe)
   - [DB Schema](https://github.com/codestates/road-to-interview/wiki/DB-Schema)
@@ -12,5 +12,6 @@
   - [API Documents](https://github.com/codestates/road-to-interview/wiki/API-Documents)
   - [Flow Chart](https://github.com/codestates/road-to-interview/wiki/Flow-Chart)
 
-- [Reference](https://github.com/codestates/road-to-interview/wiki/References)
+- Tech
+  - [Tech Reference](https://github.com/codestates/road-to-interview/wiki/References)
 
