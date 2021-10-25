@@ -37,12 +37,13 @@ new: 구글 소셜 로그인
 [게시판 글쓰기] => feature/2-write-board
 ```
 <img width="1303" alt="34" src="https://user-images.githubusercontent.com/73890790/138645148-8674a736-ef72-474e-823c-f08a5ca4e980.png">
+
 ## 📍 예외사항 대응하기 - feature에서 기능 개발 이후, develop 브랜치에 병합할 때, 충돌 발생
 
-📍 develop을 feature 브랜치에 병합한 이후, 충돌 사항을 해결하기 - 페어 체크!
+### 📍 develop을 feature 브랜치에 병합한 이후, 충돌 사항을 해결하기 - 페어 체크!
 ![12](https://user-images.githubusercontent.com/73890790/138645170-aa374323-a355-4163-a358-167505fbcb12.png)
 
-📍 충돌을 수정완료 한 뒤에는 다시 feature 브랜치를 develop 브랜치에 병합하면 완료된다.
+### 📍 충돌을 수정완료 한 뒤에는 다시 feature 브랜치를 develop 브랜치에 병합하면 완료된다.
 ![23](https://user-images.githubusercontent.com/73890790/138645173-4dae0992-265b-490c-8e0f-4eb85e81c237.png)
 
 # PR 형식
