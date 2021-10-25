@@ -11,5 +11,5 @@
 # Request List
 <img width="1024" alt="Untitled5" src="https://user-images.githubusercontent.com/73890790/138644048-4b63f9fe-f778-43cb-ae7c-3b80bffb36eb.png">
 
-# Client & Server Request
+# Client Request & Server Response
 <img width="979" alt="Untitled 6" src="https://user-images.githubusercontent.com/73890790/138644479-090563df-f21f-4b01-94f6-10f36a818b30.png">
