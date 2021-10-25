@@ -37,7 +37,7 @@
 
 ### 김용건
 - Position : Back-end
-- Stack : express, node.js, mongoDB, mongoose, JWT, Jest
+- Stack : 
 <details>
 <summary> Work </summary> 
 <div markdown="1"> 
@@ -67,7 +67,7 @@
 
 ### 정성준
 - Position : Front-end
-- Stack : React.js, Styled-components, react-router-dom, axios
+- Stack : 
 <details>
 <summary> Work </summary> 
 <div markdown="1">
@@ -94,7 +94,7 @@
 
 ### 임 훈
 - Position : Front-end
-- Stack : React.js, styled-components, react-router-dom, axios
+- Stack : 
 <details>
 <summary> Work </summary> 
 <div markdown="1">  
