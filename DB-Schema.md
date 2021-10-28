@@ -1,2 +1,2 @@
 # DB Schema
-<img width="935" alt="schema" src="https://user-images.githubusercontent.com/73890790/138644629-8d5c9092-2e8a-48b2-ad38-b145da19ec6e.png">
+<img width="935" alt="schema" src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/4aa7aa31-523e-4e8a-a75a-4078ffef265f/RTI_%282%29.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20211028%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20211028T062208Z&X-Amz-Expires=86400&X-Amz-Signature=574b4da439503a86a5cca949fc7076e6959bdc543878deeab4662d08b99da930&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22RTI%2520%282%29.png%22">
