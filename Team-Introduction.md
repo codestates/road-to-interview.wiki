@@ -115,7 +115,6 @@
 <div markdown="1">  
 
 ### Common 
-+ Client Contributions
 + ### 인터뷰 영상테스트 페이지
   - WebRTC API를 통해 녹화 기능
   - 페이지 레이아웃, 반응형 페이지
