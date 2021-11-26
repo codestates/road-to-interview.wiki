@@ -109,7 +109,7 @@
 
 ### 임 훈
 - Position : Front-end
-- Stack : React-Hooks, Redux, Emotion, framer-motion
+- Stack : React-Hooks, Redux, Emotion, AWS(S3,Route53,Certificate Manager,CodePipeline,CloudFront)
 <details>
 <summary> Work </summary> 
 <div markdown="1">  
