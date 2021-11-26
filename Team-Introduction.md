@@ -109,29 +109,28 @@
 
 ### 임 훈
 - Position : Front-end
-- Stack : 
+- Stack : React-Hooks, Redux, Emotion, framer-motion
 <details>
 <summary> Work </summary> 
 <div markdown="1">  
 
 ### Common 
-- 
-- 
++ Client Contributions
++ ### 인터뷰 영상테스트 페이지
+  - WebRTC API를 통해 녹화 기능
+  - 페이지 레이아웃, 반응형 페이지
+  - 카운트타이머 기능, 프로그레스바
+  - 스크립트 모달
+  - 결과창 로컬에 저장기능
 
-### Client 
++ ### 개발자 구직공고 페이지
+  - 그리드 레이아웃, 반응형 페이지
 
-+ Contributions
-  - InterviewTest 녹화, 녹음 기능
-  - InterviewTest 페이지 레이아웃 및 반응형 디자인
-  - 
-  - 
-  - 
-  - 
++ ### 클라이언트 배포
+  - CodePipeline, CloudFront를 이용하여 자동배포
+  - S3, Route53, Certificate Manager를 이용하여 HTTPS배포
+  - Manifest.json과 serviceWorker 설정을 통해 PWA 배포
 
-### 
-+ 
-+ 
-+ 
 </div>
 </details>
 
